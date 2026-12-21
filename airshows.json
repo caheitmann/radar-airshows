@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "airshows": [
     {
       "id": "aero-india-2027",
@@ -51,6 +51,21 @@
       "rangeMiles": 10,
       "near": true,
       "confirmed": true
+    },
+    {
+      "id": "barksdale-defenders-of-liberty-2027",
+      "name": "DEFENDERS OF LIBERTY",
+      "venue": "Barksdale Air Force Base",
+      "place": "Bossier City, LA",
+      "latitude": 32.5,
+      "longitude": -93.66,
+      "start": "2027-04-03",
+      "end": "2027-04-04",
+      "url": "https://www.barksdale.af.mil/Home/Defenders-of-Liberty-Air-Show/",
+      "why": "Barksdale open house: B-52s and B-1s on the ramp, jet and warbird demos",
+      "rangeMiles": 15,
+      "near": true,
+      "confirmed": false
     },
     {
       "id": "sun-n-fun-2027",
