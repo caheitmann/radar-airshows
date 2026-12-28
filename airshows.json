@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "airshows": [
     {
       "id": "aero-india-2027",
@@ -36,6 +36,21 @@
       "open": "08:00",
       "close": "18:00",
       "timeZone": "Australia/Melbourne"
+    },
+    {
+      "id": "laredo-stars-and-stripes-air-show-2027",
+      "name": "LAREDO STARS & STRIPES",
+      "venue": "Laredo International Airport",
+      "place": "Laredo, TX",
+      "latitude": 27.54,
+      "longitude": -99.46,
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "url": "https://wbcalaredo.org/",
+      "why": "WBCA Washington's Birthday air show: military jets and aerobatic acts",
+      "rangeMiles": 10,
+      "near": true,
+      "confirmed": false
     },
     {
       "id": "bluebonnet-air-show-2027",
